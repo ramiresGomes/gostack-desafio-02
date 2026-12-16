@@ -11,10 +11,10 @@
     "bcryptjs": "^2.4.3",
     "express": "^4.17.3",
     "jsonwebtoken": "^9.0.0",
-    "pg": "^7.18.1",
+    "pg": "^8.23.1",
     "pg-hstore": "^2.3.3",
     "sequelize": "^6.37.8",
-    "yup": "^0.28.1"
+    "yup": "^1.7.1"
   },
   "devDependencies": {
     "eslint": "^6.8.0",
@@ -26,5 +26,8 @@
     "prettier": "^1.19.1",
     "sequelize-cli": "^5.5.1",
     "sucrase": "^3.12.1"
+  },
+  "resolutions": {
+    "uuid": "11.1.1"
   }
 }
